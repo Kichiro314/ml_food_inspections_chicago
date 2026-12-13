@@ -24,7 +24,7 @@ https://catalog.data.gov/dataset/food-inspections
 ### Презентация
 
 С презентацией можно ознакомиться, перейдя по ссылке 
-https://docs.google.com/presentation/d/1PcGw-gjbNayRMEG0LI-2UX2kIxfPgBNG/edit?usp=sharing&ouid=100331710923823539779&rtpof=true&sd=true
+https://docs.google.com/presentation/d/1kaap4-POKYfGxwfqZs8yyzX5h99gdIaG/edit?usp=sharing&ouid=100331710923823539779&rtpof=true&sd=true
 
 
 ### Выводы
